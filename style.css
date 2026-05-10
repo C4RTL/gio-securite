@@ -576,6 +576,25 @@ ul { list-style: none; }
   box-shadow: 0 8px 25px rgba(232,106,46,0.35);
 }
 
+/* --- Section Dividers --- */
+.section-divider {
+  line-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.section-divider svg {
+  display: block;
+  width: 100%;
+  height: 60px;
+}
+.divider-dark-to-primary { background: var(--color-bg-dark); }
+.divider-primary-to-alt { background: var(--color-bg-alt); }
+.divider-alt-to-dark { background: var(--color-bg-alt); }
+.divider-dark-to-contact {
+  background: linear-gradient(135deg, var(--color-bg-dark) 0%, var(--color-primary-dark) 100%);
+}
+
 /* --- Footer --- */
 .footer {
   background: #070F18;
